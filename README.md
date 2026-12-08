@@ -2,7 +2,17 @@
 
 A small practice app with a FastAPI backend and a basic web frontend.
 
-## Run
+## Follow the belo instruction properly to run the project
+
+
+# Pre-requsite for installing dependencies
+
+Provide a virtual environment by creating and activating it:
+```bash
+python -m venv .venv
+
+.venv\Scripts\activate.bat
+``` 
 
 Install the backend dependencies:
 
@@ -10,17 +20,13 @@ Install the backend dependencies:
 python -m pip install -r backend/requirements.txt
 ```
 
-Start the backend and frontend in separate terminals:
+Start the backend:
 
 ```bash
 python -m uvicorn backend.main:app --reload
 ```
 
-```bash
-python -m http.server 5500 --directory frontend
-```
-
-Open <http://127.0.0.1:5500>.
+Open `frontend/index.html` in VS Code and launch it with the Live Server extension.
 
 ## Database
 
