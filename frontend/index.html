@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f5f2">
+    <title>Account | Personal</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <a class="wordmark" href="/" aria-label="Personal account home">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        personal
+      </a>
+
+      <section class="card" aria-labelledby="page-title">
+        <div id="account-view">
+          <p class="eyebrow">YOUR SPACE, YOUR PACE</p>
+          <h1 id="page-title">Welcome back</h1>
+          <p class="intro">Sign in to your account, or create one to get started.</p>
+
+          <div class="tabs" role="tablist" aria-label="Account options">
+            <button class="tab is-active" id="login-tab" type="button" role="tab"
+              aria-selected="true" aria-controls="login-form">Log in</button>
+            <button class="tab" id="signup-tab" type="button" role="tab"
+              aria-selected="false" aria-controls="signup-form">Sign up</button>
+          </div>
+
+          <p class="message" id="message" role="status" aria-live="polite"></p>
+
+          <form id="login-form" class="form" role="tabpanel" aria-labelledby="login-tab">
+            <label for="login-email">Email</label>
+            <input id="login-email" name="email" type="email" autocomplete="email"
+              placeholder="you@example.com" required>
+
+            <label for="login-password">Password</label>
+            <input id="login-password" name="password" type="password"
+              autocomplete="current-password" placeholder="Your password" required>
+
+            <button class="submit-button" type="submit">Log in</button>
+          </form>
+
+          <form id="signup-form" class="form" role="tabpanel" aria-labelledby="signup-tab" hidden>
+            <label for="signup-name">Name</label>
+            <input id="signup-name" name="name" type="text" autocomplete="name"
+              placeholder="Your name" maxlength="100" required>
+
+            <label for="signup-email">Email</label>
+            <input id="signup-email" name="email" type="email" autocomplete="email"
+              placeholder="you@example.com" required>
+
+            <label for="signup-password">Password</label>
+            <input id="signup-password" name="password" type="password"
+              autocomplete="new-password" placeholder="At least 8 characters"
+              minlength="8" maxlength="72" required>
+
+            <button class="submit-button" type="submit">Create account</button>
+          </form>
+        </div>
+
+        <div id="welcome-view" class="welcome-view" hidden>
+          <p class="eyebrow">YOU'RE SIGNED IN</p>
+          <h1 id="welcome-title">Welcome</h1>
+          <p class="intro" id="welcome-email"></p>
+          <button class="submit-button" id="logout-button" type="button">Log out</button>
+        </div>
+      </section>
+
+      <p class="footnote">A simple, personal place to begin.</p>
+    </main>
+  </body>
+</html>
