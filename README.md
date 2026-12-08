@@ -7,7 +7,7 @@ A small practice app with a FastAPI backend and a basic web frontend.
 
 # Pre-requsite for installing dependencies
 
-Provide a virtual environment by creating and activating it:
+Provide a virtual environment by creating and activating it using the provided terminal instruction:
 ```bash
 python -m venv .venv
 
