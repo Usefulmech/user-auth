@@ -2,3 +2,5 @@ fastapi
 bcrypt
 sqlalchemy
 uvicorn
+python-dotenv
+pymysql
